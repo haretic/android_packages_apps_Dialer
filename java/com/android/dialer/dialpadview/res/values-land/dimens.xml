@@ -22,4 +22,9 @@
   <!-- The bottom space of the dialpad to account for the dial button -->
   <dimen name="dialpad_bottom_space_height">52dp</dimen>
   <dimen name="rotary_dial_size">224dp</dimen>
+  <!-- Turned, the keypad stands in a full-height column (layout-w480dp-land): its grid takes
+       the column's height down to the call button, as the portrait sheet's 212dp would leave the
+       keys 40dp tall over an empty half. The r1's 413dp-tall landscape, less the status bar
+       (24), digits (44), spaces and some slack; the grid's own bottom space holds the button -->
+  <dimen name="dialpad_grid_height">320dp</dimen>
 </resources>
