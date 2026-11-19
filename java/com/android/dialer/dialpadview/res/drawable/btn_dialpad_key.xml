@@ -18,13 +18,8 @@
     android:color="?android:attr/colorControlHighlight">
   <item>
     <selector>
-      <item android:state_focused="true">
-        <shape>
-          <corners android:radius="12dp"/>
-          <stroke android:width="2dp" android:color="@color/dialer_theme_color_light"/>
-          <solid android:color="?android:attr/colorControlHighlight"/>
-        </shape>
-      </item>
+      <!-- No focused stroke of its own: the wheel's ring marks the focused key, and the two
+           drew a doubled ring -->
       <item android:drawable="@android:color/transparent"/>
     </selector>
   </item>
